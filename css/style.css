@@ -1,0 +1,555 @@
+:root {
+    --color-blood-red: #660005;      
+    --color-blood-dark: #450003;      
+    --color-ruddy-pink: #DF8F9C;    
+    --color-goldenrod: #FAF4D4;      
+    --color-text-dark: #2B090B;      
+    --color-white: #ffffff;
+
+    --font-serif: 'Instrument Serif', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+    --radius-card: 20px;
+    --radius-pill: 9999px;
+    --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--color-goldenrod);
+    font-family: var(--font-sans);
+}
+
+body {
+    background-color: var(--color-goldenrod);
+    color: var(--color-text-dark);
+    min-height: 100vh;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body > * {
+    width: 100%;
+    max-width: 1100px;
+}
+
+header {
+    background-color: var(--color-goldenrod);
+    padding: 2.2rem 3rem 1.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(102, 0, 5, 0.12);
+}
+
+header h1 {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--color-blood-red);
+    letter-spacing: -0.5px;
+}
+
+header nav {
+    display: flex;
+    gap: 1.8rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: var(--color-blood-red);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    transition: var(--transition);
+    position: relative;
+    padding-bottom: 4px;
+}
+
+header nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--color-ruddy-pink);
+    transition: var(--transition);
+}
+
+header nav a:hover {
+    color: var(--color-blood-dark);
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+#inicio {
+    background: linear-gradient(135deg, var(--color-blood-red) 0%, var(--color-blood-dark) 100%);
+    padding: 4.5rem 3.5rem;
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+#inicio div:first-child > p:first-of-type {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--color-goldenrod);
+    text-transform: uppercase;
+    background: rgba(223, 143, 156, 0.18);
+    border: 1px solid rgba(223, 143, 156, 0.4);
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: var(--radius-pill);
+    margin-bottom: 1.2rem;
+}
+
+#inicio h2 {
+    font-family: var(--font-serif);
+    font-size: 4rem;
+    line-height: 1.05;
+    color: var(--color-goldenrod);
+    font-style: italic;
+    font-weight: 400;
+    margin-bottom: 0.6rem;
+}
+
+#inicio h3 {
+    font-size: 1.2rem;
+    color: var(--color-ruddy-pink);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+#inicio div:first-child > p:last-of-type {
+    color: rgba(250, 244, 212, 0.9);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 2.2rem;
+}
+
+#inicio a {
+    display: inline-flex;
+    background-color: var(--color-ruddy-pink);
+    color: var(--color-blood-red);
+    padding: 14px 30px;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transition: var(--transition);
+}
+
+#inicio a:hover {
+    background-color: var(--color-goldenrod);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35);
+}
+
+#inicio div:last-child {
+    display: flex;
+    justify-content: center;
+}
+
+#inicio div:last-child img {
+    width: 100%;
+    max-width: 320px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid var(--color-ruddy-pink);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+#projetos {
+    background-color: var(--color-goldenrod);
+    color: var(--color-text-dark);
+    padding: 5.5rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+}
+
+#projetos > h2,
+#projetos > p:first-of-type {
+    grid-column: 1 / -1;
+}
+
+#projetos h2 {
+    font-family: var(--font-serif);
+    font-size: 3.4rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+}
+
+#projetos > p:first-of-type {
+    font-size: 1.1rem;
+    color: #5c3a3c;
+    margin-bottom: 1rem;
+}
+
+#projetos .projeto {
+    background: var(--color-white);
+    color: var(--color-text-dark);
+    border: 1px solid rgba(102, 0, 5, 0.15);
+    border-radius: var(--radius-card);
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: var(--transition);
+    position: relative;
+}
+
+#projetos .projeto::before {
+    content: 'PROJETO';
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: var(--color-blood-red);
+    opacity: 0.65;
+    font-weight: 700;
+}
+
+#conquistas {
+    background-color: var(--color-blood-red);
+    color: var(--color-goldenrod);
+    padding: 5.5rem 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+}
+
+#conquistas > h2,
+#conquistas > p:first-of-type {
+    grid-column: 1 / -1;
+}
+
+#conquistas h2 {
+    font-family: var(--font-serif);
+    font-size: 3.4rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-goldenrod);
+}
+
+#conquistas > p:first-of-type {
+    font-size: 1.1rem;
+    color: rgba(250, 244, 212, 0.8);
+    margin-bottom: 1rem;
+}
+
+#conquistas .projeto {
+    background: var(--color-goldenrod);
+    color: var(--color-text-dark);
+    border: 1px solid rgba(223, 143, 156, 0.4);
+    border-radius: var(--radius-card);
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: var(--transition);
+    position: relative;
+}
+
+#conquistas .projeto::before {
+    content: 'CONQUISTA';
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: var(--color-blood-red);
+    opacity: 0.65;
+    font-weight: 700;
+}
+
+.projeto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+.projeto h3 {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+    margin-bottom: 1rem;
+}
+
+.projeto p:first-of-type {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #3d181a;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+#projetos .projeto p:last-of-type {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-blood-red);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1.8rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(102, 0, 5, 0.12);
+}
+
+.projeto a {
+    display: inline-flex;
+    background-color: transparent;
+    color: var(--color-blood-red);
+    border: 1.5px solid var(--color-blood-red);
+    padding: 12px 24px;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+    align-self: flex-start;
+}
+
+.projeto a:hover {
+    background-color: var(--color-blood-red);
+    color: var(--color-goldenrod);
+}
+
+#habilidades {
+    background-color: var(--color-ruddy-pink);
+    padding: 5rem 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+#habilidades > h2,
+#habilidades > p {
+    width: 100%;
+}
+
+#habilidades h2 {
+    font-family: var(--font-serif);
+    font-size: 3.4rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+}
+
+#habilidades > p {
+    font-size: 1.1rem;
+    color: #3d0c0f;
+    margin-bottom: 2rem;
+}
+
+.habilidade {
+    flex: 1 1 calc(20% - 1.25rem);
+    min-width: 160px;
+    background-color: var(--color-goldenrod);
+    border: 1px solid rgba(102, 0, 5, 0.18);
+    border-radius: 16px;
+    padding: 1.8rem 1.4rem;
+    transition: var(--transition);
+}
+
+.habilidade:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-blood-red);
+    box-shadow: 0 10px 20px rgba(102, 0, 5, 0.15);
+}
+
+.habilidade h3 {
+    font-size: 1.5rem;
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--color-blood-red);
+    margin-bottom: 0.6rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-ruddy-pink);
+}
+
+.habilidade p {
+    font-size: 0.9rem;
+    color: #4a2d2f;
+}
+
+#interesses {
+    background-color: var(--color-goldenrod);
+    color: var(--color-text-dark);
+    padding: 5.5rem 4rem;
+}
+
+#interesses h2 {
+    font-family: var(--font-serif);
+    font-size: 3.4rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+    margin-bottom: 0.8rem;
+}
+
+#interesses > p:first-of-type {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    max-width: 780px;
+    color: #4a2d2f;
+    margin-bottom: 2.5rem;
+}
+
+#interesses h3 {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#interesses h3::before {
+    content: '✦';
+    color: var(--color-ruddy-pink);
+    font-size: 1.1rem;
+}
+
+#interesses p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #3d181a;
+    max-width: 800px;
+}
+
+#interesses ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+#interesses li {
+    background: rgba(223, 143, 156, 0.25);
+    border: 1px solid var(--color-ruddy-pink);
+    color: var(--color-blood-red);
+    padding: 8px 18px;
+    border-radius: var(--radius-pill);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+#interesses li:hover {
+    background: var(--color-blood-red);
+    color: var(--color-goldenrod);
+    border-color: var(--color-blood-red);
+}
+
+#contato {
+    background-color: var(--color-ruddy-pink);
+    color: var(--color-blood-red);
+    padding: 5rem 4rem;
+    text-align: center;
+}
+
+#contato h2 {
+    font-family: var(--font-serif);
+    font-size: 3.4rem;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-blood-red);
+    margin-bottom: 0.8rem;
+}
+
+#contato p {
+    font-size: 1.15rem;
+    color: #3d0c0f;
+    max-width: 580px;
+    margin: 0 auto 2.5rem;
+}
+
+.contato-links a {
+    display: inline-flex;
+    margin: 0.5rem 0.8rem;
+    background-color: var(--color-blood-red);
+    color: var(--color-goldenrod);
+    padding: 14px 34px;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.contato-links a:hover {
+    background-color: var(--color-goldenrod);
+    color: var(--color-blood-red);
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: var(--color-goldenrod);
+    color: rgba(102, 0, 5, 0.7);
+    padding: 2.5rem 3rem;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(102, 0, 5, 0.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 860px) {
+    header, footer {
+        flex-direction: column;
+        gap: 1.2rem;
+        text-align: center;
+        padding: 2rem 1.5rem;
+    }
+
+    #inicio {
+        grid-template-columns: 1fr;
+        padding: 3.5rem 1.5rem;
+        text-align: center;
+    }
+
+    #inicio div:first-child > p:last-of-type {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #projetos,
+    #conquistas {
+        grid-template-columns: 1fr;
+        padding: 3.5rem 1.5rem;
+    }
+
+    #habilidades,
+    #interesses,
+    #contato {
+        padding: 3.5rem 1.5rem;
+    }
+}
