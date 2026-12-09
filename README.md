@@ -6,6 +6,10 @@ Este projeto consiste no desenvolvimento de um portfólio pessoal com o objetivo
 
 O site foi criado para compartilhar um pouco sobre minha formação como estudante de Desenvolvimento de Sistemas, além de demonstrar meus conhecimentos em desenvolvimento web e minha personalidade.
 
+# Inspiração Inicial (Paleta de Cores)
+
+![alt text](309e2bd55b74041d0d379b0a7df0b27e-1.jpg)
+
 ## Funcionalidades
 
 O portfólio está organizado nas seguintes seções:
